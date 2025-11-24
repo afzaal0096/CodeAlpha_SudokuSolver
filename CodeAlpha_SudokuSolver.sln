@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CodeAlpha_SudokuSolver", "CodeAlpha_SudokuSolver\CodeAlpha_SudokuSolver.vcxproj", "{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Debug|x64.ActiveCfg = Debug|x64
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Debug|x64.Build.0 = Debug|x64
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Debug|x86.ActiveCfg = Debug|Win32
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Debug|x86.Build.0 = Debug|Win32
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Release|x64.ActiveCfg = Release|x64
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Release|x64.Build.0 = Release|x64
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Release|x86.ActiveCfg = Release|Win32
+		{DDF64B94-2598-49C9-9FD1-C59C4C85BA4D}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42DBC777-A8AC-4477-A83B-2FB0AA322616}
+	EndGlobalSection
+EndGlobal
